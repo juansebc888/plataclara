@@ -28,8 +28,9 @@ export default function Page() {
         answer={
           <>
             <p>
-              Si un banco te cobró algo raro, reclama primero por escrito al
-              banco. Si no responde, ve al Defensor del Consumidor.
+              Si un banco o Daviplata te cobró algo raro, reclama primero ahí
+              mismo y pide el número de radicado. Si en 15 días hábiles no te
+              responden, ve al Defensor del Consumidor o a la Superfinanciera.
             </p>
             <p>Todo es gratis. Nadie te puede cobrar por atenderte.</p>
           </>
@@ -50,7 +51,7 @@ export default function Page() {
             <OfficialLink href="https://www.fiscalia.gov.co" label="fiscalia.gov.co" />
           </div>
 
-          <h2 className={`h2 ${shared.gapTop}`}>A dónde ir, según el problema.</h2>
+          <h2 className={`h2 ${shared.gapTop}`}>A dónde ir, en orden.</h2>
           <ol className="list-plain">
             {CHANNELS.map((c) => (
               <li key={c.name}>
@@ -87,8 +88,8 @@ export default function Page() {
                 ))}
               </ul>
               <p className={shared.gapTop}>
-                No publicamos teléfonos ni direcciones de oficinas: cambian.
-                El dato correcto está en cada enlace oficial.
+                Solo damos teléfonos oficiales que revisamos. No damos
+                direcciones porque cambian: búscalas en cada enlace oficial.
               </p>
             </div>
           </div>

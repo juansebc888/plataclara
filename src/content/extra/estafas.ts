@@ -42,13 +42,13 @@ export const SECTIONS: ExtraSection[] = [
         {
           h: "Pon clave a todo",
           p: [
-            "Bloqueo en el celular, clave en la billetera digital y en WhatsApp (verificación en dos pasos, en Ajustes > Cuenta). Si te roban el celular, la plata no se va con él.",
+            "Bloqueo en el celular, clave en la billetera digital y en WhatsApp (verificación en dos pasos, en Ajustes > Cuenta; arriba te explicamos cómo). Si te roban el celular, la plata no se va con él.",
           ],
         },
         {
           h: "Cuelga y llama tú",
           p: [
-            "Si alguien dice ser del banco, cuelga y marca tú el número que aparece detrás de tu tarjeta o en la app oficial. Los estafadores pueden hacer que en la pantalla salga el nombre del banco.",
+            "Si alguien dice ser del banco, cuelga y marca tú el número que aparece detrás de tu tarjeta o, si no tienes tarjeta, el que sale en la app oficial. Los estafadores pueden hacer que en la pantalla salga el nombre del banco.",
           ],
         },
         {

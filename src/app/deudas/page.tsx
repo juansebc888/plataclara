@@ -106,6 +106,11 @@ export default function Page() {
                 debes, mes tras mes. Escoge un monto y mira:
               </p>
               <LazyGotaAGota />
+              <p>
+                <Link href="/herramientas/gota-a-gota" prefetch={false}>
+                  Abrir la calculadora en su propia página
+                </Link>
+              </p>
             </div>
           </div>
 
@@ -171,6 +176,18 @@ export default function Page() {
                 Se pide en centros de conciliación y notarías. No borra la
                 deuda y tiene requisitos. Pregunta por él antes de pedir más
                 prestado.
+              </p>
+              <p>
+                <strong>¿Sirve para el gota a gota?</strong> No cuentes con
+                eso. Es un trámite con papeles, firmas y un conciliador. El
+                gota a gota no firma nada, no da recibos y no va a una
+                reunión. Contra él, el camino es la denuncia, no la
+                insolvencia.
+              </p>
+              <p>
+                Sí puede servirte si también le debes a bancos, cooperativas
+                o almacenes y ya no das abasto. Pregunta gratis en un
+                consultorio jurídico de una universidad.
               </p>
             </div>
           </div>
