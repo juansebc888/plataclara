@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { EXTRA } from "@/content/extra";
 import { Art } from "@/components/ui/Art";
 import { PageHero } from "@/components/ui/PageHero";
 import { NextStep } from "@/components/ui/NextStep";
@@ -63,8 +65,8 @@ export default function Page() {
 
       <section className={shared.details}>
         <div className="shell">
-          <details className="more-details">
-            <summary>¿Qué es el historial de crédito?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Qué es el historial de crédito?</h3>
             <div className="more-body">
               <p>
                 Es el registro de si pagas lo que debes y cuándo. Cuando pides
@@ -76,10 +78,10 @@ export default function Page() {
                 que gana más y paga tarde.
               </p>
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>Cuatro creencias que no son ciertas</summary>
+          <div className="more-details">
+            <h3 className="h3">Cuatro creencias que no son ciertas</h3>
             <div className="more-body">
               {CREDIT_MYTHS.map(([myth, truth]) => (
                 <p key={myth}>
@@ -87,10 +89,10 @@ export default function Page() {
                 </p>
               ))}
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>Tus derechos sobre tu información</summary>
+          <div className="more-details">
+            <h3 className="h3">Tus derechos sobre tu información</h3>
             <div className="more-body">
               <ul className="list-plain">
                 {CREDIT_RIGHTS.map((r) => (
@@ -98,10 +100,10 @@ export default function Page() {
                 ))}
               </ul>
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿Dónde reviso mi historial gratis?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Dónde reviso mi historial gratis?</h3>
             <div className="more-body">
               {BUREAUS.map((b) => (
                 <p key={b.name}>
@@ -110,9 +112,11 @@ export default function Page() {
                 </p>
               ))}
             </div>
-          </details>
+          </div>
         </div>
       </section>
+
+      <MoreInfo sections={EXTRA.credito} />
 
       <NextStep
         links={[

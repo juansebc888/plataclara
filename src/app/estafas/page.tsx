@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { EXTRA } from "@/content/extra";
 import { Art } from "@/components/ui/Art";
 import { PageHero } from "@/components/ui/PageHero";
 import { NextStep } from "@/components/ui/NextStep";
@@ -69,8 +71,8 @@ export default function Page() {
         <div className="shell">
           <h2 className={`h2 ${shared.detailsHead}`}>Las estafas más comunes.</h2>
           {SCAMS.map((s) => (
-            <details key={s.slug} className="more-details">
-              <summary>{s.name}</summary>
+            <div key={s.slug} className="more-details">
+              <h3 className="h3">{s.name}</h3>
               <div className="more-body">
                 <blockquote className={shared.quote}>{s.looksLike}</blockquote>
                 <p>
@@ -85,11 +87,11 @@ export default function Page() {
                   <strong>Si ya caíste:</strong> {s.ifCaught}
                 </p>
               </div>
-            </details>
+            </div>
           ))}
 
-          <details className="more-details">
-            <summary>Si ya te pasó, no es culpa tuya</summary>
+          <div className="more-details">
+            <h3 className="h3">Si ya te pasó, no es culpa tuya</h3>
             <div className="more-body">
               <p>
                 Los estafadores son profesionales. Usan la prisa, el susto y
@@ -108,9 +110,11 @@ export default function Page() {
                 <OfficialLink href="https://www.superfinanciera.gov.co" label="superfinanciera.gov.co" />
               </p>
             </div>
-          </details>
+          </div>
         </div>
       </section>
+
+      <MoreInfo sections={EXTRA.estafas} />
 
       <NextStep
         links={[

@@ -87,23 +87,23 @@ export default async function Page({
 
       <section className={shared.details}>
         <div className="shell">
-          <details className="more-details">
-            <summary>Ver más sobre {p.name}</summary>
+          <div className="more-details">
+            <h3 className="h3">Ver más sobre {p.name}</h3>
             <div className="more-body">
               <p>{p.detail.intro}</p>
               <p>Para quién: {p.forWhom}</p>
               <p>{p.reality}</p>
             </div>
-          </details>
+          </div>
           {p.detail.sections.map((sec) => (
-            <details key={sec.title} className="more-details">
-              <summary>{sec.title}</summary>
+            <div key={sec.title} className="more-details">
+              <h3 className="h3">{sec.title}</h3>
               <div className="more-body">
                 {sec.body.map((b) => (
                   <p key={b}>{b}</p>
                 ))}
               </div>
-            </details>
+            </div>
           ))}
         </div>
       </section>

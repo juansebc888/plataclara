@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { EXTRA } from "@/content/extra";
 import Link from "next/link";
 import { Art } from "@/components/ui/Art";
 import { PageHero } from "@/components/ui/PageHero";
@@ -68,8 +70,8 @@ export default function Page() {
 
       <section className={shared.details}>
         <div className="shell">
-          <details className="more-details">
-            <summary>¿Y si la semana viene mala?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Y si la semana viene mala?</h3>
             <div className="more-body">
               <ul className="list-plain">
                 {BAD_WEEK.map((t) => (
@@ -77,9 +79,9 @@ export default function Page() {
                 ))}
               </ul>
             </div>
-          </details>
-          <details className="more-details">
-            <summary>¿Lo puedo tener anotado?</summary>
+          </div>
+          <div className="more-details">
+            <h3 className="h3">¿Lo puedo tener anotado?</h3>
             <div className="more-body">
               <p>
                 Sí. Funciona mejor escrito que en la cabeza. En{" "}
@@ -90,9 +92,11 @@ export default function Page() {
                 anotar tu número.
               </p>
             </div>
-          </details>
+          </div>
         </div>
       </section>
+
+      <MoreInfo sections={EXTRA.presupuesto} />
 
       <NextStep
         links={[

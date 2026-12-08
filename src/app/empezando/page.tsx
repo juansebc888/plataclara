@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { EXTRA } from "@/content/extra";
 import { Art } from "@/components/ui/Art";
 import { PageHero } from "@/components/ui/PageHero";
 import { CheckList } from "@/components/ui/CheckList";
@@ -90,16 +92,16 @@ export default function Page() {
 
       <section className={shared.details}>
         <div className="shell">
-          <details className="more-details">
-            <summary>Ver más sobre lo que te piden</summary>
+          <div className="more-details">
+            <h3 className="h3">Ver más sobre lo que te piden</h3>
             <div className="more-body">
               <CheckList yes={NEEDED} no={NOT_NEEDED} yesLabel="Sí necesitas" noLabel="No necesitas" />
               <Illustration name="cedula" caption="Para una cuenta básica, con la cédula basta." />
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿Qué cuenta me conviene?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Qué cuenta me conviene?</h3>
             <div className="more-body">
               {ACCOUNT_TYPES.map((t) => (
                 <div key={t.name}>
@@ -112,10 +114,10 @@ export default function Page() {
                 </div>
               ))}
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿Dónde saco o meto plata sin ir al banco?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Dónde saco o meto plata sin ir al banco?</h3>
             <div className="more-body">
               <p>
                 En una tienda, droguería o papelería del barrio con el letrero
@@ -127,10 +129,10 @@ export default function Page() {
                 caption="Busca el letrero del banco en la tienda, la droguería o la papelería."
               />
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿La cuenta sencilla tiene límites?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿La cuenta sencilla tiene límites?</h3>
             <div className="more-body">
               <p>
                 Sí. Lo que puedes tener guardado suele llegar hasta{" "}
@@ -144,10 +146,10 @@ export default function Page() {
                 Solo puedes tener <strong>una</strong> cuenta de este tipo.
               </p>
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿Mi plata está segura en el banco?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Mi plata está segura en el banco?</h3>
             <div className="more-body">
               <p>
                 Sí, si la entidad está vigilada por el gobierno. Un fondo del
@@ -164,9 +166,11 @@ export default function Page() {
                 <OfficialLink href="https://www.superfinanciera.gov.co" label="superfinanciera.gov.co" />
               </p>
             </div>
-          </details>
+          </div>
         </div>
       </section>
+
+      <MoreInfo sections={EXTRA.empezando} />
 
       <NextStep
         links={[

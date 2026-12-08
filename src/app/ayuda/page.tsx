@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { EXTRA } from "@/content/extra";
 import { Art } from "@/components/ui/Art";
 import { PageHero } from "@/components/ui/PageHero";
 import { NextStep } from "@/components/ui/NextStep";
@@ -62,8 +64,8 @@ export default function Page() {
       <section className={shared.details}>
         <div className="shell">
           {CHANNELS.map((c) => (
-            <details key={c.name} className="more-details">
-              <summary>Cómo llegar: {c.name}</summary>
+            <div key={c.name} className="more-details">
+              <h3 className="h3">Cómo llegar: {c.name}</h3>
               <div className="more-body">
                 <p>{c.how}</p>
                 <p>{c.cost}</p>
@@ -73,11 +75,11 @@ export default function Page() {
                   </p>
                 ) : null}
               </div>
-            </details>
+            </div>
           ))}
 
-          <details className="more-details">
-            <summary>Tres cosas que casi nadie te dice</summary>
+          <div className="more-details">
+            <h3 className="h3">Tres cosas que casi nadie te dice</h3>
             <div className="more-body">
               <ul className="list-plain">
                 {RIGHTS_NOTES.map((n) => (
@@ -89,9 +91,11 @@ export default function Page() {
                 El dato correcto está en cada enlace oficial.
               </p>
             </div>
-          </details>
+          </div>
         </div>
       </section>
+
+      <MoreInfo sections={EXTRA.ayuda} />
 
       <NextStep
         links={[

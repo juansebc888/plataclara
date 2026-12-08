@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { EXTRA } from "@/content/extra";
 import Link from "next/link";
 import { Art } from "@/components/ui/Art";
 import { PageHero } from "@/components/ui/PageHero";
@@ -95,8 +97,8 @@ export default function Page() {
 
       <section className={styles.details}>
         <div className="shell">
-          <details className="more-details">
-            <summary>¿Cuánto me están cobrando de verdad?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Cuánto me están cobrando de verdad?</h3>
             <div className="more-body">
               <p>
                 El gota a gota no te dice la tasa. Te dice una cuota diaria
@@ -105,10 +107,10 @@ export default function Page() {
               </p>
               <LazyGotaAGota />
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿Cómo sé si es ilegal lo que me cobran?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Cómo sé si es ilegal lo que me cobran?</h3>
             <div className="more-body">
               <p>
                 La ley pone un máximo a lo que te pueden cobrar por prestarte.
@@ -150,10 +152,10 @@ export default function Page() {
                 caption="Por encima de la línea roja, cobrar intereses es un delito."
               />
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿Y si ya no puedo pagar nada?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Y si ya no puedo pagar nada?</h3>
             <div className="more-body">
               <p>
                 Existe un trámite legal para personas que ya no pueden pagar
@@ -171,9 +173,11 @@ export default function Page() {
                 prestado.
               </p>
             </div>
-          </details>
+          </div>
         </div>
       </section>
+
+      <MoreInfo sections={EXTRA.deudas} />
 
       <NextStep
         links={[

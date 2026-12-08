@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { EXTRA } from "@/content/extra";
 import Link from "next/link";
 import { Art } from "@/components/ui/Art";
 import { PageHero } from "@/components/ui/PageHero";
@@ -67,8 +69,8 @@ export default function Page() {
 
       <section className={shared.details}>
         <div className="shell">
-          <details className="more-details">
-            <summary>¿Toda esa plata hay que devolverla?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Toda esa plata hay que devolverla?</h3>
             <div className="more-body">
               <p>
                 <strong>Plata que no se devuelve:</strong> se llama capital
@@ -91,10 +93,10 @@ export default function Page() {
                 guardada para la vejez. El gobierno le suma un premio.
               </p>
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿Qué hace cada programa?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Qué hace cada programa?</h3>
             <div className="more-body">
               {PROGRAMS.map((p) => (
                 <div key={p.slug}>
@@ -108,10 +110,10 @@ export default function Page() {
                 </div>
               ))}
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿A dónde voy a pedirlo?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿A dónde voy a pedirlo?</h3>
             <div className="more-body">
               <p>
                 Casi ningún programa atiende directo. Se pide en una entidad
@@ -131,9 +133,11 @@ export default function Page() {
                 abierto.
               </p>
             </div>
-          </details>
+          </div>
         </div>
       </section>
+
+      <MoreInfo sections={EXTRA.programas} />
 
       <NextStep
         links={[

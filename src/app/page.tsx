@@ -10,10 +10,15 @@ export default function Home() {
       <section className={styles.hero}>
         <div className="shell">
           <h1 className={`h1 ${styles.title}`}>
-            ¿Qué te preocupa de <span className="underline-mark">la plata?</span>
+            ¿Qué te preocupa de la plata?
           </h1>
           <p className={styles.trust}>
-            Gratis. Sin publicidad. Sin registrarte. No vendemos nada.
+            Guías sencillas sobre ahorro, deudas, préstamos y cuentas, para
+            quien gana en efectivo. Con datos de la Superfinanciera, el Banco
+            de la República y Colpensiones.{" "}
+            <Link href="/sobre-el-proyecto" prefetch={false}>
+              ¿Quién hace esto?
+            </Link>
           </p>
           <p className={styles.pick}>Toca tu pregunta:</p>
           <Questions />

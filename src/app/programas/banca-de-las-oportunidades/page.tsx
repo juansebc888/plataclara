@@ -99,8 +99,8 @@ export default function Page() {
 
       <section className={shared.details}>
         <div className="shell">
-          <details className="more-details">
-            <summary>¿Qué es un microcrédito?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Qué es un microcrédito?</h3>
             <div className="more-body">
               <p>
                 Un préstamo pequeño para quien trabaja por su cuenta o tiene un
@@ -113,10 +113,10 @@ export default function Page() {
                 hace cuánto trabajas en eso, quién te conoce en el barrio.
               </p>
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿En qué se diferencia de un gota a gota?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿En qué se diferencia de un gota a gota?</h3>
             <div className="more-body">
               <p><strong>Microcrédito formal:</strong></p>
               <ul className="list-plain">
@@ -135,10 +135,10 @@ export default function Page() {
                 <li>Si te atrasas, te presionan para cobrar.</li>
               </ul>
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿A dónde voy a preguntar?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿A dónde voy a preguntar?</h3>
             <div className="more-body">
               {ALLIES.map((a) => (
                 <p key={a.name}>
@@ -149,10 +149,10 @@ export default function Page() {
                 </p>
               ))}
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿Cómo sé si la entidad es seria?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Cómo sé si la entidad es seria?</h3>
             <div className="more-body">
               <p>
                 Los bancos los vigila la Superfinanciera. Las cooperativas, casi
@@ -169,7 +169,7 @@ export default function Page() {
                 <OfficialLink href="https://www.supersolidaria.gov.co" label="supersolidaria.gov.co" />
               </div>
             </div>
-          </details>
+          </div>
         </div>
       </section>
 
