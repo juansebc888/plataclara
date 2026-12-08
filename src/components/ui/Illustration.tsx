@@ -97,14 +97,11 @@ function Usura() {
       aria-label={`Comparación anual: el máximo legal es ${percent(legal)} y un gota a gota cobra ${percent(gotaEA, 0)}`}
     >
       <line x1="16" y1={legalTop} x2="304" y2={legalTop} stroke="var(--red)" strokeWidth="2" strokeDasharray="7 5" />
-      <text x="16" y={legalTop - 8} fontSize={T.label} fill="var(--red-text)" fontWeight="700">
-        Techo legal
+      <text x="16" y={legalTop - 10} fontSize={T.key} fill="var(--red-text)" fontWeight="800">
+        Techo legal: {percent(legal)}
       </text>
 
       <rect x="62" y={legalTop} width="64" height={h(legal)} rx="4" fill="var(--amber)" />
-      <text x="94" y={legalTop - 8} fontSize={T.key} fill="var(--ink)" fontWeight="800" textAnchor="middle">
-        {percent(legal)}
-      </text>
       <text x="94" y="196" fontSize={T.label} fill="var(--ink-2)" textAnchor="middle">Máximo legal</text>
 
       <rect x="196" y={base - 140} width="64" height="140" rx="4" fill="var(--red)" />
@@ -112,7 +109,7 @@ function Usura() {
         {percent(gotaEA, 0)}
       </text>
       <text x="228" y="196" fontSize={T.label} fill="var(--ink-2)" textAnchor="middle">Gota a gota</text>
-      <text x="304" y="208" fontSize={T.label} fill="var(--ink-3)" textAnchor="end">al año</text>
+      <text x="16" y="20" fontSize={T.label} fill="var(--ink-3)">Interés al año</text>
     </svg>
   );
 }

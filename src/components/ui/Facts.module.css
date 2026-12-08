@@ -21,7 +21,7 @@
 
 .lead {
   font-family: var(--font-display), sans-serif;
-  font-weight: 800;
+  font-weight: 700;
   font-size: clamp(26px, 2.9vw, 34px);
   line-height: 1.02;
   letter-spacing: -0.04em;
