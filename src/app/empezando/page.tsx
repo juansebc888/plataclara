@@ -20,10 +20,10 @@ import shared from "../subpage.module.css";
 export const metadata: Metadata = {
   title: "Abrir tu primera cuenta",
   description:
-    "Qué necesitas de verdad para abrir una cuenta de ahorros en Colombia: solo la cédula. Sin fiador, sin contrato de trabajo y sin saldo mínimo.",
+    "Qué necesitas de verdad para abrir una cuenta de ahorros en Colombia: tu documento de identidad (cédula, o PPT si eres migrante). Sin fiador, sin contrato de trabajo y sin saldo mínimo.",
   openGraph: {
     title: "Abrir tu primera cuenta",
-    description: "Qué necesitas de verdad para abrir una cuenta de ahorros en Colombia: solo la cédula. Sin fiador, sin contrato de trabajo y sin saldo mínimo.",
+    description: "Qué necesitas de verdad para abrir una cuenta de ahorros en Colombia: tu documento de identidad (cédula, o PPT si eres migrante). Sin fiador, sin contrato de trabajo y sin saldo mínimo.",
     url: "/empezando",
   },
   alternates: { canonical: "/empezando" },
@@ -40,8 +40,9 @@ export default function Page() {
         answer={
           <>
             <p>
-              Sí puedes, aunque no tengas trabajo fijo. Solo necesitas tu
-              cédula.
+              Sí puedes, aunque no tengas trabajo fijo. Lo principal es tu
+              documento: la cédula si eres colombiano, o el PPT o la cédula de
+              extranjería si eres migrante.
             </p>
             <p>No piden fiador, ni contrato, ni plata para abrirla.</p>
           </>
@@ -96,7 +97,7 @@ export default function Page() {
             <h3 className="h3">Ver más sobre lo que te piden</h3>
             <div className="more-body">
               <CheckList yes={NEEDED} no={NOT_NEEDED} yesLabel="Sí necesitas" noLabel="No necesitas" />
-              <Illustration name="cedula" caption="Para una cuenta básica, con la cédula basta." />
+              <Illustration name="cedula" caption="Para una cuenta básica, basta tu documento: cédula, cédula de extranjería o PPT." />
             </div>
           </div>
 

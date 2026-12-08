@@ -28,8 +28,9 @@ export default function Page() {
         answer={
           <>
             <p>
-              Empieza con una cuenta de ahorros y después un préstamo pequeño
-              que sí puedas pagar a tiempo.
+              Empieza con un préstamo pequeño que sí puedas pagar a tiempo. Si
+              tienes negocio, un microcrédito es la puerta más común, aunque no
+              tengas cuenta ni historial.
             </p>
             <p>Pagar a tiempo es lo que hace que después te presten más.</p>
           </>

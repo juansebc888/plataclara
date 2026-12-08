@@ -12,8 +12,8 @@ import type { CheckItem } from "@/components/ui/CheckList";
 
 export const NEEDED: CheckItem[] = [
   {
-    text: "Tu cédula",
-    note: "Física y vigente. Es el requisito principal en casi todas las entidades.",
+    text: "Tu documento de identidad",
+    note: "Vigente. Si eres colombiano, la cédula. Si eres migrante, el PPT (Permiso por Protección Temporal) o la cédula de extranjería. Más abajo está todo lo de migrantes.",
   },
   {
     text: "Ser mayor de 18 años",
@@ -63,7 +63,7 @@ export type AccountType = {
 export const ACCOUNT_TYPES: AccountType[] = [
   {
     name: "Cuenta sencilla (de «trámite simplificado»)",
-    what: "La cuenta de ahorros más fácil de abrir. Solo con la cédula. Es la que te recomendamos para empezar.",
+    what: "La cuenta de ahorros más fácil de abrir. Solo con tu documento. Es la que te recomendamos para empezar.",
     good: "Sin cuota de manejo, sin saldo mínimo y se puede activar desde un celular básico.",
     watch:
       "Tiene un tope de cuánto puedes guardar y cuánto puedes sacar al mes. Solo se permite una por persona.",
@@ -72,7 +72,7 @@ export const ACCOUNT_TYPES: AccountType[] = [
   {
     name: "Billetera digital",
     what: "Una cuenta que vive en una aplicación del celular, como las que ofrecen varios bancos.",
-    good: "Se abre en minutos con la cédula y el número de celular. Sirve para recibir y enviar plata.",
+    good: "Se abre en minutos con tu documento y un número de celular colombiano. Sirve para recibir y enviar plata.",
     watch:
       "Necesitas un teléfono inteligente y datos o wifi para usarla.",
     tone: "blue",
@@ -97,7 +97,7 @@ export const BASIC_PHONE_STEPS: [string, string][] = [
     "Aparece una lista de entidades. Escoge con cuál quieres abrir la cuenta.",
   ],
   [
-    "Escribe los datos de tu cédula",
+    "Escribe los datos de tu documento",
     "Te pide número de documento y algunos datos personales.",
   ],
   [
