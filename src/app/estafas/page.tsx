@@ -28,8 +28,9 @@ export default function Page() {
         answer={
           <>
             <p>
-              Si te piden plata antes de prestarte, es estafa. Ningún préstamo
-              de verdad cobra por adelantado.
+              Si te piden plata antes de darte algo (un préstamo, un premio,
+              un subsidio o un trabajo), es estafa. Nada de verdad cobra por
+              adelantado.
             </p>
             <p>No consignes nada. Pregúntale a alguien de confianza.</p>
           </>

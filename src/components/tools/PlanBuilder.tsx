@@ -47,7 +47,7 @@ const TASKS: Record<Goal, string[]> = {
     "Escribir en una frase para qué necesito la plata",
     "Anotar cuánto vendo en una semana normal",
     "Preguntar en un banco o cooperativa si manejan microcrédito",
-    "Buscar si hay una convocatoria abierta de capital semilla: en el Fondo Emprender del SENA (fondoemprender.com) y en la Alcaldía de Barranquilla",
+    "Buscar si hay una convocatoria abierta de capital semilla: en el Fondo Emprender del SENA (fondoemprender.com) y en la alcaldía de tu ciudad",
     "Antes de firmar: preguntar cuota, número de cuotas y total a pagar",
   ],
 };

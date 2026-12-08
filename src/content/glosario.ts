@@ -149,12 +149,6 @@ export const TERMS: Term[] = [
     group: "credito",
   },
   {
-    term: "Entidad vigilada",
-    short: "Un banco, billetera o cooperativa que el Estado revisa.",
-    long: "Si es vigilada, tiene reglas que cumplir y puedes quejarte ante quien la vigila. Búscala en superfinanciera.gov.co o en supersolidaria.gov.co.",
-    group: "cuentas",
-  },
-  {
     term: "Radicado",
     short: "El número que te dan cuando pones una queja o haces un trámite.",
     long: "Guárdalo. Con ese número preguntas cómo va tu caso y pruebas que sí reclamaste.",

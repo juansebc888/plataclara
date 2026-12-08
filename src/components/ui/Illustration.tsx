@@ -161,14 +161,14 @@ const DIAGRAMS: Record<IllustrationKey, () => React.ReactNode> = {
     <svg viewBox="0 0 320 176" role="img" aria-label="Una cédula colombiana: para una cuenta básica es el único documento indispensable">
       <rect x="20" y="24" width="196" height="120" rx="10" fill="#fff" stroke="var(--line-strong)" strokeWidth="2" />
       <path d="M20 34a10 10 0 0 1 10-10h176a10 10 0 0 1 10 10v16H20Z" fill="var(--blue)" />
-      <text x="32" y="42" fontSize={T.label} fill="#fff" fontWeight="700">CÉDULA</text>
+      <text x="32" y="42" fontSize={T.label} fill="#fff" fontWeight="700">DOCUMENTO</text>
       <rect x="34" y="62" width="48" height="60" rx="4" fill="var(--paper)" stroke="var(--line)" />
       <circle cx="58" cy="82" r="11" fill="var(--line)" />
       <path d="M42 118c2-12 8-17 16-17s14 5 16 17" fill="var(--line)" />
       <rect x="96" y="66" width="100" height="8" rx="4" fill="var(--line)" />
       <rect x="96" y="82" width="74" height="8" rx="4" fill="var(--line)" />
       <rect x="96" y="102" width="92" height="12" rx="4" fill="var(--blue)" opacity="0.28" />
-      <text x="118" y="166" fontSize={T.label} fill="var(--ink-2)" textAnchor="middle">Vigente y física</text>
+      <text x="118" y="166" fontSize={T.label} fill="var(--ink-2)" textAnchor="middle">Cédula, PPT o C.E.</text>
       <circle cx="268" cy="66" r="26" fill="var(--green)" opacity="0.15" />
       <path d="M258 66l7 7 13-14" stroke="var(--green-text)" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
       <text x="268" y="114" fontSize={T.key} fill="var(--green-text)" fontWeight="800" textAnchor="middle">Esto basta</text>

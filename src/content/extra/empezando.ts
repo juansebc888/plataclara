@@ -38,7 +38,7 @@ export const SECTIONS: ExtraSection[] = [
         {
           h: "Dónde te ayudan",
           p: [
-            "En la página «Hablar con alguien» (/ayuda) de este sitio están los lugares a dónde acudir. Para dudas del PPT o del PEP, la fuente oficial es Migración Colombia: migracioncolombia.gov.co.",
+            "En la página «Hablar con alguien» de este sitio (menú Más) están los lugares a dónde acudir. Para dudas del PPT o del PEP, la fuente oficial es Migración Colombia: migracioncolombia.gov.co.",
           ],
         },
       ],
@@ -123,7 +123,7 @@ export const SECTIONS: ExtraSection[] = [
         {
           h: "Para recuperarla",
           p: [
-            "Con tu cédula y una SIM nueva con el mismo número, vuelves a entrar desde otro celular. Por eso conviene que la cuenta esté a tu nombre y con tu número, no con el de otra persona.",
+            "Con tu documento (cédula o PPT) y una SIM nueva con el mismo número, vuelves a entrar desde otro celular. Por eso conviene que la cuenta esté a tu nombre y con tu número, no con el de otra persona.",
           ],
         },
       ],

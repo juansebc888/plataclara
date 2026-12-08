@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { MoreInfo } from "@/components/ui/MoreInfo";
 import { EXTRA } from "@/content/extra";
+import { GOTA_SECTIONS } from "@/content/extra/deudas";
 import Link from "next/link";
 import { Art } from "@/components/ui/Art";
 import { PageHero } from "@/components/ui/PageHero";
@@ -44,7 +45,10 @@ export default function Page() {
               Cobrar lo que cobra un gota a gota es un delito, aunque tú
               hayas aceptado.
             </p>
-            <p>Si te amenazan, llama al 123 y denuncia. Es gratis.</p>
+            <p>
+              Si te amenazan, llama al <a href="tel:123">123</a> y denuncia.
+              Es gratis.
+            </p>
           </>
         }
         art={<Art name="deudas" />}
@@ -59,7 +63,14 @@ export default function Page() {
               una deuda, es un delito. Aunque sí debas la plata.
             </p>
             <ol>
-              <li>Si estás en peligro ahora, llama al <strong>123</strong>.</li>
+              <li>
+                Si estás en peligro ahora, llama al{" "}
+                <a href="tel:123"><strong>123</strong></a>.
+              </li>
+              <li>
+                Si te exigen plata con amenazas, llama al Gaula de la Policía:{" "}
+                <a href="tel:165"><strong>165</strong></a>.
+              </li>
               <li>
                 Denuncia en la Fiscalía o con la Policía. No cuesta y no
                 necesitas abogado.
@@ -91,6 +102,44 @@ export default function Page() {
             <Link href="/ayuda" prefetch={false} className="btn">
               Ver a quién llamar o ir
             </Link>
+          </p>
+        </div>
+      </section>
+
+      <MoreInfo sections={GOTA_SECTIONS} />
+
+      <section className={styles.body}>
+        <div className="shell">
+          <h2 className="h2">Dónde pedir un préstamo legal.</h2>
+          <ul className="list-plain">
+            <li>
+              <strong>Credichévere</strong>, de la Alcaldía de Barranquilla.
+              Presta a pequeños comerciantes y vendedores informales.{" "}
+              <OfficialLink
+                href="https://barranquilla.gov.co/documento/barranquilla-es-inclusion-financiera/?version=1"
+                label="barranquilla.gov.co"
+              />
+            </li>
+            <li>
+              <strong>Bancamía</strong>, banco de microcrédito para gente que
+              trabaja por su cuenta.{" "}
+              <OfficialLink href="https://www.bancamia.com.co" label="bancamia.com.co" />
+            </li>
+            <li>
+              <strong>Cooperativas</strong> del barrio o del gremio. Pregunta
+              la tasa efectiva anual antes de firmar.
+            </li>
+          </ul>
+          <p className={styles.gapTop}>
+            <strong>Si te dicen que no:</strong> pregunta por qué y prueba en
+            otra entidad. A veces piden más tiempo en tu oficio o un codeudor
+            (alguien que firma contigo). No vuelvas al gota a gota.
+          </p>
+          <p className={styles.gapTop}>
+            <strong>Asesoría legal gratis:</strong> el Consultorio Jurídico de
+            la Universidad del Norte (Calle 74 # 58-79) atiende gratis. Lleva
+            tus cuentas y tus pruebas.{" "}
+            <OfficialLink href="https://www.uninorte.edu.co" label="uninorte.edu.co" />
           </p>
         </div>
       </section>
@@ -187,7 +236,8 @@ export default function Page() {
               <p>
                 Sí puede servirte si también le debes a bancos, cooperativas
                 o almacenes y ya no das abasto. Pregunta gratis en un
-                consultorio jurídico de una universidad.
+                consultorio jurídico de una universidad, como el
+                de la Universidad del Norte.
               </p>
             </div>
           </div>
