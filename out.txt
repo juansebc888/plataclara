@@ -15,13 +15,37 @@ La clave y el código no se comparten. Ni con el banco, ni con la policía, ni c
 Si es demasiado bueno, no es. Ganancias garantizadas, préstamos sin requisitos y sueldos irreales son el anzuelo.
 Consúltalo con alguien antes de mover plata. El estafador necesita que decidas solo y rápido. Contarlo en voz alta rompe el hechizo.
 
-Si ya consignaste o diste tu clave, hoy mismo:
+Si ya consignaste o diste tu clave o un código, hoy mismo:
 
 No consignes más. Eso no te devuelve lo anterior.
-Si diste la clave o el código, llama a tu banco al número que está en la tarjeta y bloquéala.
+Bloquea tu cuenta. Si tienes tarjeta, llama al número que está detrás de la tarjeta. Si usas Nequi o Daviplata y no tienes tarjeta, hazlo desde la app o la línea oficial (mira abajo).
+Cambia tu clave apenas recuperes el control.
 Guarda los chats, los números y los comprobantes.
-Denuncia en la Fiscalía. Es gratis y no necesitas abogado.
+Denuncia. Llama gratis al 122 (Fiscalía) desde el celular, o al 123 (Policía) si es urgente. No necesitas abogado.
 Página oficial: fiscalia.gov.co
+Si usas Nequi o Daviplata y diste el código.
+
+El código que te llega por mensaje es la llave de tu cuenta. Si ya lo diste, actúa rápido.
+
+Nequi: entra a la app y busca la opción para bloquear tu cuenta. Si no puedes entrar, usa el chat de «Ayuda» o llama al 300 600 0100. Después cambia tu clave en la app.
+Daviplata: entra a la app y toca «¿Necesitas ayuda?» para que un asesor bloquee la cuenta. También puedes marcar #688 desde tu celular. Después cambia tu clave.
+Si un número no te contesta, búscalo dentro de la app oficial. Nunca uses un número que te mandó otra persona.
+Página oficial: ayuda.nequi.com.co
+Protege tu WhatsApp.
+Activa la verificación en dos pasos. En WhatsApp ve a Ajustes > Cuenta > Verificación en dos pasos y crea un PIN de seis números. Así nadie se queda con tu WhatsApp aunque tenga tu código.
+Bloquea y reporta al estafador. Abre el chat, toca el nombre o el número arriba y elige «Reportar» y «Bloquear». No respondas ni abras sus enlaces.
+¿Te dijeron que ganaste un subsidio?
+
+Los subsidios de verdad, como Colombia Mayor y Renta Ciudadana, no cobran nada. Ni para inscribirte, ni para pagarte. Si te piden plata para «reclamar» un subsidio, es estafa.
+
+Prosperidad Social nunca te pide claves, códigos ni números de cuenta.
+Renta Ciudadana no tiene inscripción: el gobierno escoge a los hogares. Quien te ofrezca «inscribirte» te está engañando.
+Para saber si de verdad eres beneficiaria, consulta en la página de Prosperidad Social o llama a su línea 601 482 9090.
+También puedes preguntar en la alcaldía, en la oficina de programas sociales o del adulto mayor.
+Página oficial: prosperidadsocial.gov.co
+Palabras que te van a decir.
+Radicado: el número que te dan cuando pones una queja o denuncia. Anótalo: con él preguntas cómo va tu caso.
+Entidad vigilada: un banco o billetera que el gobierno revisa a través de la Superfinanciera.
 Las estafas más comunes.
 El préstamo que pide plata por adelantado
 «Préstamo aprobado sin codeudor ni Datacrédito. Solo consigna $150.000 de estudio de crédito y hoy mismo te desembolsamos.»
@@ -45,7 +69,7 @@ Meten prisa y susto: «su plata está en riesgo ahora mismo».
 Piden la clave, el código de verificación o que instales una aplicación para «revisar».
 Con ese código entran a tu cuenta y la vacían.
 
-Si ya caíste: Cuelga y llama tú al número que aparece en la tarjeta o en la página oficial del banco, nunca al que te llamó. Reporta de una vez y pide el número de radicado.
+Si ya caíste: Cuelga y llama tú al número que está detrás de la tarjeta, en la app oficial o en la página del banco (si usas Nequi o Daviplata sin tarjeta, búscalo en la app). Nunca llames al que te llamó. Reporta de una vez y pide el número de radicado: es el número de tu reclamo.
 
 La pirámide
 «Metes $500.000 y en un mes te devuelvo $700.000. Y si traes a alguien, ganas más.»
@@ -70,6 +94,17 @@ A veces piden datos personales, que es lo que en realidad venían buscando.
 
 Si ya caíste: No consignes nada más. Si diste datos personales, avísale a tu banco y cambia las claves.
 
+El subsidio que te cobra por pagarte
+«Felicitaciones, salió beneficiaria de un subsidio del gobierno. Para reclamarlo consigne $50.000 de trámite.»
+
+La señal: Colombia Mayor, Renta Ciudadana y los programas de Prosperidad Social no cobran nada. Ni para inscribirte ni para pagarte.
+
+Llega por WhatsApp, llamada o redes, con logos del gobierno.
+Dicen que el subsidio se pierde si no pagas hoy.
+Piden plata, tu clave o el código que te llega al celular.
+
+Si ya caíste: No consignes más. Si diste un código, bloquea tu cuenta. Denuncia al 122 y consulta tu caso real con Prosperidad Social o en la alcaldía.
+
 El trabajo que cobra por darte trabajo
 «Vacante disponible, pago diario. Solo debe pagar $80.000 del curso y el uniforme para empezar el lunes.»
 
@@ -87,7 +122,7 @@ Los estafadores son profesionales. Usan la prisa, el susto y la esperanza. Caer 
 
 Lo único que sí es un error es callarse por vergüenza. Denunciar ayuda a que agarren al que lo hizo.
 
-Si la estafa usó un banco o una entidad vigilada, pon también la queja en la Superfinanciera (la oficina del gobierno que vigila a los bancos).
+Si la estafa usó un banco o una entidad vigilada (vigilada por el gobierno), pon también la queja en la Superfinanciera.
 
 Página oficial: superfinanciera.gov.co
 
@@ -115,11 +150,11 @@ Si la ganancia depende de meter a más gente, es una pirámide. Siempre se cae, 
 Cómo protegerte.
 Pon clave a todo
 
-Bloqueo en el celular, clave en la billetera digital y en WhatsApp (verificación en dos pasos, en Ajustes > Cuenta). Si te roban el celular, la plata no se va con él.
+Bloqueo en el celular, clave en la billetera digital y en WhatsApp (verificación en dos pasos, en Ajustes > Cuenta; arriba te explicamos cómo). Si te roban el celular, la plata no se va con él.
 
 Cuelga y llama tú
 
-Si alguien dice ser del banco, cuelga y marca tú el número que aparece detrás de tu tarjeta o en la app oficial. Los estafadores pueden hacer que en la pantalla salga el nombre del banco.
+Si alguien dice ser del banco, cuelga y marca tú el número que aparece detrás de tu tarjeta o, si no tienes tarjeta, el que sale en la app oficial. Los estafadores pueden hacer que en la pantalla salga el nombre del banco.
 
 Verifica la entidad
 
