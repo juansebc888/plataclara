@@ -5,6 +5,8 @@ import { NextStep } from "@/components/ui/NextStep";
 import { LazyAhorro } from "@/components/tools/LazyTools";
 import { REFERENCE } from "@/lib/finance";
 import { money } from "@/lib/format";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { SECTIONS as AHORRO_EXTRA } from "@/content/extra/ahorro";
 import styles from "../../subpage.module.css";
 
 export const metadata: Metadata = {
@@ -42,8 +44,8 @@ export default function Page() {
             <LazyAhorro />
           </div>
 
-          <details className={`more-details ${styles.gapTop}`}>
-            <summary>¿Qué es un CDT?</summary>
+          <div className={`more-details ${styles.gapTop}`}>
+            <h3 className="h3">¿Qué es un CDT?</h3>
             <div className="more-body">
               <p>
                 Un CDT es un ahorro en el banco donde dejas la plata quieta un
@@ -65,9 +67,9 @@ export default function Page() {
                 .
               </p>
             </div>
-          </details>
-          <details className="more-details">
-            <summary>¿Por qué el primer año sale igual?</summary>
+          </div>
+          <div className="more-details">
+            <h3 className="h3">¿Por qué el primer año sale igual?</h3>
             <div className="more-body">
               <p>
                 Los intereses se pagan cuando el CDT termina, no antes. En el
@@ -78,9 +80,11 @@ export default function Page() {
                 Cambia a cinco o diez años y mira cómo se abre la diferencia.
               </p>
             </div>
-          </details>
+          </div>
         </div>
       </section>
+
+      <MoreInfo sections={AHORRO_EXTRA} />
 
       <NextStep
         links={[

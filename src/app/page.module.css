@@ -11,9 +11,10 @@
 
 .trust {
   font-size: 17px;
-  font-weight: 600;
-  color: var(--green-text);
-  margin: 0 0 16px;
+  line-height: 1.55;
+  color: var(--ink-2);
+  max-width: 56ch;
+  margin: 0 0 24px;
 }
 
 .pick {

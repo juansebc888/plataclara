@@ -27,8 +27,8 @@ export const CREDIT_MYTHS: [string, string][] = [
 
 export const CREDIT_STEPS: [string, string][] = [
   [
-    "Abre una cuenta de ahorros",
-    "Es el primer registro de que existes para el sistema financiero. Sin esto, lo demás no arranca.",
+    "Si puedes, abre una cuenta de ahorros",
+    "Ayuda a que el sistema financiero te conozca, pero no es obligatoria. Los bancos de microcrédito le prestan a gente que nunca ha tenido cuenta: lo que miran es tu negocio.",
   ],
   [
     "Consulta qué dicen de ti",

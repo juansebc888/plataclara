@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { EXTRA } from "@/content/extra";
 import Link from "next/link";
 import { Art } from "@/components/ui/Art";
 import { PageHero } from "@/components/ui/PageHero";
 import { NextStep } from "@/components/ui/NextStep";
-import { BAD_WEEK, BUCKETS, METHOD_STEPS } from "@/content/presupuesto";
+import { BAD_WEEK, BUCKETS, METHOD_STEPS, SHORT_DAY } from "@/content/presupuesto";
 import shared from "../subpage.module.css";
 
 export const metadata: Metadata = {
@@ -29,7 +31,12 @@ export default function Page() {
               Todos los días, apenas te pagan, parte la plata en tres: lo de
               hoy, lo fijo y lo guardado.
             </p>
-            <p>Haz la cuenta con tu día malo, no con el bueno.</p>
+            <p>Haz la cuenta con lo que te queda libre en tu día malo, no con el bueno.</p>
+            <p>
+              <Link href="/mi-plan" prefetch={false} className="btn">
+                Arma tu plan en Mi plan
+              </Link>
+            </p>
           </>
         }
         art={<Art name="presupuesto" />}
@@ -68,8 +75,18 @@ export default function Page() {
 
       <section className={shared.details}>
         <div className="shell">
-          <details className="more-details">
-            <summary>¿Y si la semana viene mala?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Y si el día malo no alcanza para el arriendo?</h3>
+            <div className="more-body">
+              <ul className="list-plain">
+                {SHORT_DAY.map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+          <div className="more-details">
+            <h3 className="h3">¿Y si la semana viene mala?</h3>
             <div className="more-body">
               <ul className="list-plain">
                 {BAD_WEEK.map((t) => (
@@ -77,9 +94,9 @@ export default function Page() {
                 ))}
               </ul>
             </div>
-          </details>
-          <details className="more-details">
-            <summary>¿Lo puedo tener anotado?</summary>
+          </div>
+          <div className="more-details">
+            <h3 className="h3">¿Lo puedo tener anotado?</h3>
             <div className="more-body">
               <p>
                 Sí. Funciona mejor escrito que en la cabeza. En{" "}
@@ -90,9 +107,11 @@ export default function Page() {
                 anotar tu número.
               </p>
             </div>
-          </details>
+          </div>
         </div>
       </section>
+
+      <MoreInfo sections={EXTRA.presupuesto} />
 
       <NextStep
         links={[

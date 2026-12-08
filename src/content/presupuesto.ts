@@ -33,6 +33,14 @@ export const BUCKETS: Bucket[] = [
 
 export const METHOD_STEPS: [string, string][] = [
   [
+    "Anota una semana",
+    "Si no sabes para dónde se va la plata, empieza aquí. Durante siete días anota todo lo que entra y todo lo que sale, hasta la gaseosa. Con eso sabes cuánto ganas de verdad y en qué se te va.",
+  ],
+  [
+    "Saca lo que te queda libre",
+    "Libre es lo que te queda en la mano después de pagar lo que cuesta trabajar ese día. Si trabajas con moto: a lo que cobraste réstale la gasolina, lo del dueño de la moto o la cuota del crédito, la recarga del celular y el parqueadero. Con eso, y no con lo que cobraste, haces todas las cuentas.",
+  ],
+  [
     "Suma lo que cae fijo cada mes",
     "Arriendo, servicios, cuotas, colegio. Todo lo que llega sí o sí. Anótalo una vez.",
   ],
@@ -46,12 +54,20 @@ export const METHOD_STEPS: [string, string][] = [
   ],
   [
     "Calcula con tu día malo, no con el bueno",
-    "Si un día bueno son $80.000 y uno malo $30.000, planea con $30.000. Lo que sobre es ganancia.",
+    "Si un día bueno te quedan $80.000 libres y uno malo $30.000, planea con $30.000. Lo que sobre es ganancia.",
   ],
   [
     "Lo que sobra se parte en dos",
     "Una parte para guardar, otra para gastar sin culpa. Si todo es para guardar, no aguantas.",
   ],
+];
+
+/** Cuando el día malo no alcanza para la parte diaria de lo fijo. */
+export const SHORT_DAY: string[] = [
+  "Pasa. No te desesperes: lo que faltó hoy lo repones con el próximo día bueno. Anota cuánto quedaste debiéndole al sobre del arriendo.",
+  "Mejor ponte una meta por semana y no por día. Multiplica tu número diario por los días que trabajas en la semana. Si al final de la semana llegaste, vas bien, aunque un día no hayas llegado.",
+  "Habla con el dueño de la casa antes de que se venza el mes, no después. Pregúntale si le puedes pagar por semana. A muchos les sirve recibir algo seguro cada sábado.",
+  "Si los días malos son la mayoría, el problema no es el método: el arriendo o la cuota pesan mucho para lo que entra. Ahí toca revisar esos gastos.",
 ];
 
 export const BAD_WEEK: string[] = [

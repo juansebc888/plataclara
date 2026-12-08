@@ -23,7 +23,7 @@ const GOALS: { key: Goal; label: string; sub: string }[] = [
 const TASKS: Record<Goal, string[]> = {
   cuenta: [
     "Revisar que mi cédula esté vigente",
-    "Escoger una entidad y preguntar por la cuenta de trámite simplificado",
+    "Escoger dónde abrirla: Nequi, Daviplata u otra billetera del celular, o un banco. Pide la cuenta de trámite simplificado: solo te piden la cédula",
     "Preguntar si cobra cuota de manejo (no debería)",
     "Preguntar cuál es el tope de saldo y de retiro al mes",
     "Abrir la cuenta",
@@ -40,19 +40,20 @@ const TASKS: Record<Goal, string[]> = {
     "Calcular cuánto llevo pagado hasta hoy",
     "Preguntar en una entidad formal si puedo refinanciar",
     "No pedir un préstamo nuevo para pagar el anterior",
-    "Si hay amenazas: denunciar. Deber no le da derecho a nadie a asustarme",
+    "Si hay amenazas: denunciar gratis. Llama a la Policía al 123, al GAULA al 165 o a la Fiscalía al 122. Deber no le da derecho a nadie a asustarme",
+    "Si un banco me cobra algo que no es: reclamar primero en el banco, luego al Defensor del Consumidor Financiero y, si no resuelven, a la Superfinanciera",
   ],
   negocio: [
     "Escribir en una frase para qué necesito la plata",
     "Anotar cuánto vendo en una semana normal",
     "Preguntar en un banco o cooperativa si manejan microcrédito",
-    "Buscar si hay una convocatoria abierta de capital semilla",
+    "Buscar si hay una convocatoria abierta de capital semilla: en el Fondo Emprender del SENA (fondoemprender.com) y en la alcaldía de tu ciudad",
     "Antes de firmar: preguntar cuota, número de cuotas y total a pagar",
   ],
 };
 
 export function PlanBuilder() {
-  const [picked, setPicked] = useState<Goal[]>(["cuenta"]);
+  const [picked, setPicked] = useState<Goal[]>([]);
 
   const toggle = (g: Goal) =>
     setPicked((p) => (p.includes(g) ? p.filter((x) => x !== g) : [...p, g]));

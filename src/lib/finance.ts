@@ -39,14 +39,14 @@ export const REFERENCE = {
    * cada mes. Este valor es el de noviembre de 2026 (Resolución 1707
    * de 2026).
    */
-  usuraEA: 0.2834,
-  usuraMes: "noviembre de 2026",
+  usuraEA: 0.2927,
+  usuraMes: "diciembre de 2026",
   /**
    * Mes en que vence la cifra de usura de arriba. `npm test` falla en
    * cuanto el mes actual pase de este. Al actualizar `usuraEA`, cambia
    * también `usuraMes` y esto.
    */
-  usuraVigencia: { year: 2026, month: 11 },
+  usuraVigencia: { year: 2026, month: 12 },
   /**
    * BEPS (Colpensiones). Confirmado en el comunicado de Colpensiones del
    * 26 de enero de 2026: aporte mínimo por transacción y tope anual.

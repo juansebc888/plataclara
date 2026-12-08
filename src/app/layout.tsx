@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
-import { Bricolage_Grotesque } from "next/font/google";
+import { Source_Sans_3 } from "next/font/google";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { RevealObserver } from "@/components/ui/RevealObserver";
@@ -12,9 +12,9 @@ import "./globals.css";
  * compete with the JS on a 3G link, and `swap` paints the fallback first.
  * Body text uses the system stack (Roboto on Android): zero bytes, no reflow.
  */
-const display = Bricolage_Grotesque({
+const display = Source_Sans_3({
   subsets: ["latin"],
-  weight: ["700", "800"],
+  weight: ["600", "700"],
   variable: "--font-display",
   display: "swap",
   preload: false,

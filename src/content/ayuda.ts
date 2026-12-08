@@ -1,9 +1,12 @@
 /**
- * Canales de ayuda reales.
+ * Canales de ayuda reales. Verificado en diciembre de 2026. Revisar cada año.
  *
- * Teléfonos de la Superfinanciera tomados de su página oficial de canales
- * de atención (noviembre de 2026). La Superfinanciera no tiene oficina en
- * Barranquilla: se atiende por teléfono o en línea. Revisar cada año.
+ * - Superfinanciera: 018000 120 100 y 601 594 0200, según su página de
+ *   canales de atención (superfinanciera.gov.co/publicaciones/20650).
+ * - Daviplata #688 y botón "¿Necesita ayuda?": Blu Radio y guía UTS.
+ * - Casa del Consumidor de la SIC en Barranquilla: El Heraldo, 11/03/2026.
+ * - Consultorios jurídicos Uninorte y Uniatlántico: documentos oficiales
+ *   de cada universidad.
  */
 
 export type HelpChannel = {
@@ -18,37 +21,38 @@ export type HelpChannel = {
 
 export const CHANNELS: HelpChannel[] = [
   {
-    name: "El Defensor del Consumidor Financiero",
+    name: "Paso 1: reclama a la misma entidad",
     forWhat:
-      "Cuando un banco, cooperativa o entidad vigilada te cobró de más, no te respondió o te trató mal.",
-    how: "Toda entidad vigilada está obligada a tener uno, y es independiente de la entidad. Pregunta por él en la oficina o búscalo en la página del banco.",
-    cost: "Gratis. La ley dice expresamente que no puede costarte nada.",
+      "Siempre se empieza aquí: un cobro raro, un descuento que no reconoces, una deuda que no es tuya.",
+    how: "Pídelo por escrito, o por teléfono, y pide el número de radicado. Anótalo. La entidad tiene 15 días hábiles para responderte.",
+    cost: "Gratis.",
+    tone: "blue",
+  },
+  {
+    name: "Paso 2: el Defensor del Consumidor Financiero",
+    forWhat:
+      "Si la entidad no te respondió en 15 días hábiles, o la respuesta no te sirve.",
+    how: "Cada banco tiene uno, y no trabaja para el banco: es independiente. Búscalo en el registro de la Superfinanciera o pregunta por él en cualquier oficina del banco. Lleva tu radicado.",
+    cost: "Gratis. La ley dice que no te puede costar nada.",
     tone: "green",
     url: "https://www.superfinanciera.gov.co/publicaciones/11222/defensor-del-consumidor-financiero/",
     urlLabel: "Registro de defensores",
   },
   {
-    name: "La Superfinanciera (la oficina del gobierno que vigila a los bancos)",
+    name: "Paso 2 (otra opción): la Superfinanciera",
     forWhat:
-      "Cuando la entidad no responde, o cuando quieres que el reclamo quede en un registro oficial.",
-    how: "Llama gratis desde cualquier ciudad al 018000 120 100 (lunes a viernes, 8 a.m. a 6 p.m.) o pon la queja en su página. No tiene oficina en Barranquilla, pero no la necesitas. Puedes ir directo, sin pasar primero por el Defensor.",
+      "En vez del Defensor, puedes ir a la Superintendencia Financiera, que todos llaman Superfinanciera. Es la oficina del gobierno que vigila a los bancos.",
+    how: "Llama gratis al 018000 120 100 desde cualquier ciudad, o al 601 594 0200. Ahí te explican cómo poner la queja, o la pones en su página. Lleva tu radicado del paso 1.",
     cost: "Gratis.",
     tone: "blue",
-    url: "https://www.superfinanciera.gov.co",
-    urlLabel: "superfinanciera.gov.co",
-  },
-  {
-    name: "Reclamo directo a la entidad",
-    forWhat: "El primer paso para casi todo: un cobro raro, un descuento que no reconoces.",
-    how: "Pídelo por escrito y guarda el número de radicado. Ese papel es lo que te sirve después si toca escalar.",
-    cost: "Gratis.",
-    tone: "blue",
+    url: "https://www.superfinanciera.gov.co/publicaciones/20650",
+    urlLabel: "Quejas en superfinanciera.gov.co",
   },
   {
     name: "Policía o Fiscalía",
     forWhat:
-      "Si hay amenazas, intimidación o presión de un prestamista informal. Eso ya no es una deuda: es un delito.",
-    how: "Denuncia. No tienes que pagar para poner una denuncia y no necesitas abogado para hacerlo.",
+      "Si te amenazan, o si alguien sacó un crédito con tu nombre (eso se llama suplantación). Eso no es una deuda: es un delito.",
+    how: "Denuncia. Puedes hacerlo en línea en la página de la Fiscalía o en persona. No necesitas abogado.",
     cost: "Gratis.",
     tone: "red",
     url: "https://www.fiscalia.gov.co",
@@ -57,7 +61,7 @@ export const CHANNELS: HelpChannel[] = [
 ];
 
 export const RIGHTS_NOTES: string[] = [
-  "Puedes escoger a dónde ir: a la entidad, al Defensor del Consumidor Financiero o a la Superintendencia. No tienes que agotar uno para pasar al otro.",
-  "Para pleitos de monto menor contra un banco u otra entidad que ella vigila, la Superintendencia Financiera puede resolver sin que necesites abogado.",
-  "Ninguno de estos trámites cuesta plata. Si alguien te ofrece gestionarlos por una tarifa, desconfía.",
+  "Ninguno de estos trámites cuesta plata. Si alguien te cobra por hacerlos, desconfía.",
+  "No tienes que saber escribir bien. Puedes reclamar por teléfono o en persona, y pedir que te den el número de radicado.",
+  "Ver tu reporte en Datacrédito o TransUnion es gratis, todas las veces que quieras. Lo dice la ley (Ley 1266, cambiada por la Ley 2157 de 2021).",
 ];

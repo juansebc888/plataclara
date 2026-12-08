@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { EXTRA } from "@/content/extra";
 import { Art } from "@/components/ui/Art";
 import { PageHero } from "@/components/ui/PageHero";
 import { NextStep } from "@/components/ui/NextStep";
@@ -26,8 +28,9 @@ export default function Page() {
         answer={
           <>
             <p>
-              Si un banco te cobró algo raro, reclama primero por escrito al
-              banco. Si no responde, ve al Defensor del Consumidor.
+              Si un banco o Daviplata te cobró algo raro, reclama primero ahí
+              mismo y pide el número de radicado. Si en 15 días hábiles no te
+              responden, ve al Defensor del Consumidor o a la Superfinanciera.
             </p>
             <p>Todo es gratis. Nadie te puede cobrar por atenderte.</p>
           </>
@@ -48,7 +51,7 @@ export default function Page() {
             <OfficialLink href="https://www.fiscalia.gov.co" label="fiscalia.gov.co" />
           </div>
 
-          <h2 className={`h2 ${shared.gapTop}`}>A dónde ir, según el problema.</h2>
+          <h2 className={`h2 ${shared.gapTop}`}>A dónde ir, en orden.</h2>
           <ol className="list-plain">
             {CHANNELS.map((c) => (
               <li key={c.name}>
@@ -62,8 +65,8 @@ export default function Page() {
       <section className={shared.details}>
         <div className="shell">
           {CHANNELS.map((c) => (
-            <details key={c.name} className="more-details">
-              <summary>Cómo llegar: {c.name}</summary>
+            <div key={c.name} className="more-details">
+              <h3 className="h3">Cómo llegar: {c.name}</h3>
               <div className="more-body">
                 <p>{c.how}</p>
                 <p>{c.cost}</p>
@@ -73,11 +76,11 @@ export default function Page() {
                   </p>
                 ) : null}
               </div>
-            </details>
+            </div>
           ))}
 
-          <details className="more-details">
-            <summary>Tres cosas que casi nadie te dice</summary>
+          <div className="more-details">
+            <h3 className="h3">Tres cosas que casi nadie te dice</h3>
             <div className="more-body">
               <ul className="list-plain">
                 {RIGHTS_NOTES.map((n) => (
@@ -85,13 +88,15 @@ export default function Page() {
                 ))}
               </ul>
               <p className={shared.gapTop}>
-                No publicamos teléfonos ni direcciones de oficinas: cambian.
-                El dato correcto está en cada enlace oficial.
+                Solo damos teléfonos oficiales que revisamos. No damos
+                direcciones porque cambian: búscalas en cada enlace oficial.
               </p>
             </div>
-          </details>
+          </div>
         </div>
       </section>
+
+      <MoreInfo sections={EXTRA.ayuda} />
 
       <NextStep
         links={[

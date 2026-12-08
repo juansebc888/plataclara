@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { EXTRA } from "@/content/extra";
 import Link from "next/link";
 import { Art } from "@/components/ui/Art";
 import { PageHero } from "@/components/ui/PageHero";
@@ -67,8 +69,8 @@ export default function Page() {
 
       <section className={shared.details}>
         <div className="shell">
-          <details className="more-details">
-            <summary>¿Toda esa plata hay que devolverla?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Toda esa plata hay que devolverla?</h3>
             <div className="more-body">
               <p>
                 <strong>Plata que no se devuelve:</strong> se llama capital
@@ -91,10 +93,10 @@ export default function Page() {
                 guardada para la vejez. El gobierno le suma un premio.
               </p>
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿Qué hace cada programa?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Qué hace cada programa?</h3>
             <div className="more-body">
               {PROGRAMS.map((p) => (
                 <div key={p.slug}>
@@ -108,10 +110,36 @@ export default function Page() {
                 </div>
               ))}
             </div>
-          </details>
+          </div>
 
-          <details className="more-details">
-            <summary>¿A dónde voy a pedirlo?</summary>
+          <div className="more-details">
+            <h3 className="h3">¿Necesitas plata para una máquina de trabajo?</h3>
+            <div className="more-body">
+              <p>
+                Para comprar una máquina de coser, una nevera o una moto para
+                el negocio, lo más rápido es un microcrédito. Lo dan bancos,
+                cooperativas y ONG microfinancieras. No hace falta que tu
+                negocio esté formalizado.
+              </p>
+              <p>
+                <strong>Un ejemplo:</strong> pides $3.000.000 para una máquina
+                de coser, a 12 meses, con una tasa de 3% mensual. Pagas unos
+                $301.400 al mes. Al final habrás pagado unos $3.616.600: unos
+                $616.600 son intereses.
+              </p>
+              <p>
+                La tasa de 3% es solo un ejemplo. Cada entidad cobra distinto:
+                pide la tasa y el valor total a pagar por escrito, y compara.
+              </p>
+              <p>
+                <Link href="/credito">Mira cómo pedir un crédito sin caer en
+                un gota a gota</Link>
+              </p>
+            </div>
+          </div>
+
+          <div className="more-details">
+            <h3 className="h3">¿A dónde voy a pedirlo?</h3>
             <div className="more-body">
               <p>
                 Casi ningún programa atiende directo. Se pide en una entidad
@@ -131,9 +159,11 @@ export default function Page() {
                 abierto.
               </p>
             </div>
-          </details>
+          </div>
         </div>
       </section>
+
+      <MoreInfo sections={EXTRA.programas} />
 
       <NextStep
         links={[

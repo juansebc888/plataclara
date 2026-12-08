@@ -51,7 +51,7 @@ export const SCAMS: Scam[] = [
       "Con ese código entran a tu cuenta y la vacían.",
     ],
     ifCaught:
-      "Cuelga y llama tú al número que aparece en la tarjeta o en la página oficial del banco, nunca al que te llamó. Reporta de una vez y pide el número de radicado.",
+      "Cuelga y llama tú al número que está detrás de la tarjeta, en la app oficial o en la página del banco (si usas Nequi o Daviplata sin tarjeta, búscalo en la app). Nunca llames al que te llamó. Reporta de una vez y pide el número de radicado: es el número de tu reclamo.",
     icon: "phone",
   },
   {
@@ -85,6 +85,22 @@ export const SCAMS: Scam[] = [
     ],
     ifCaught:
       "No consignes nada más. Si diste datos personales, avísale a tu banco y cambia las claves.",
+    icon: "prize",
+  },
+  {
+    slug: "subsidio-falso",
+    name: "El subsidio que te cobra por pagarte",
+    looksLike:
+      "«Felicitaciones, salió beneficiaria de un subsidio del gobierno. Para reclamarlo consigne $50.000 de trámite.»",
+    tell:
+      "Colombia Mayor, Renta Ciudadana y los programas de Prosperidad Social no cobran nada. Ni para inscribirte ni para pagarte.",
+    how: [
+      "Llega por WhatsApp, llamada o redes, con logos del gobierno.",
+      "Dicen que el subsidio se pierde si no pagas hoy.",
+      "Piden plata, tu clave o el código que te llega al celular.",
+    ],
+    ifCaught:
+      "No consignes más. Si diste un código, bloquea tu cuenta. Denuncia al 122 y consulta tu caso real con Prosperidad Social o en la alcaldía.",
     icon: "prize",
   },
   {

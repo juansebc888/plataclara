@@ -16,8 +16,10 @@ export function Footer() {
     <footer className={styles.footer}>
       <div className="shell">
         <p className={styles.note}>
-          <strong>{SITE.name}.</strong> Gratis. Sin publicidad. No vendemos
-          nada y no te pedimos datos. {SITE.city}.
+          <strong>{SITE.name}</strong> es un proyecto educativo independiente
+          hecho en {SITE.city}. No es un banco ni presta plata. Las cifras
+          vienen de fuentes oficiales; antes de firmar algo, confírmalo con la
+          entidad.
         </p>
         <ul className={styles.links}>
           {LINKS.map((l) => (
