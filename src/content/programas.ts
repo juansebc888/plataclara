@@ -108,6 +108,35 @@ export const PROGRAMS: Program[] = [
           ],
         },
         {
+          title: "Quién puede entrar y el Sisbén",
+          body: [
+            "La regla básica: ser colombiano, mayor de 18 años y ganar menos de un salario mínimo.",
+            "Sobre el Sisbén, las reglas han cambiado con los años y no encontramos una fuente oficial actual que diga qué grupos (A, B, C o D) se exigen. No te quedes con la duda: Colpensiones tiene una consulta en su página donde pones tu cédula y te dice si puedes vincularte.",
+          ],
+        },
+        {
+          title: "A qué edad recibes la plata",
+          body: [
+            "Las mujeres a los 57 años. Los hombres a los 62. Desde esa edad, lo que ahorraste más el 20% del Estado se convierte en una plata que te pagan cada dos meses de por vida.",
+            "Si sacas la plata antes, te devuelven todo lo tuyo con rendimientos, pero pierdes el 20% del Estado.",
+          ],
+        },
+        {
+          title: "Una cuenta sencilla con $20.000 al mes",
+          body: [
+            "Si guardas $20.000 al mes durante 10 años, juntas $2.400.000. El 20% del Estado son $480.000 más. Eso da unos $2.880.000, sin contar rendimientos.",
+            "Ojo: esa suma no te la entregan de una. Se reparte en pagos cada dos meses por el resto de tu vida, así que cada pago es pequeño. Es un apoyo, no un sueldo. Cuánto te toca exactamente lo calcula Colpensiones según tu edad y tu ahorro.",
+          ],
+        },
+        {
+          title: "Cómo inscribirte",
+          body: [
+            "Por internet: entra a sede.colpensiones.gov.co, regístrate y llena el formulario de vinculación a BEPS.",
+            "En persona: ve a un punto de atención de Colpensiones con tu cédula. En Barranquilla hay punto de atención; busca la dirección vigente en colpensiones.gov.co.",
+            "Por teléfono: la línea gratuita nacional de Colpensiones que aparece en varias fuentes es 01 8000 41 09 09. Las fuentes no siempre coinciden, así que confírmala en colpensiones.gov.co antes de llamar.",
+          ],
+        },
+        {
           title: "Dónde se consigna",
           body: [
             "No hace falta ir a una oficina de Colpensiones. Se puede aportar en corresponsales bancarios, puntos de pago y canales digitales.",
@@ -117,7 +146,7 @@ export const PROGRAMS: Program[] = [
       ],
       steps: [
         ["Confirma que aplicas", "Es para quien recibe menos de un salario mínimo y no está cotizando a pensión."],
-        ["Vincúlate a BEPS", "Se hace por los canales de Colpensiones. La vinculación no cuesta."],
+        ["Vincúlate a BEPS", "En sede.colpensiones.gov.co o en un punto de atención de Colpensiones, con tu cédula. No cuesta."],
         ["Ahorra lo que puedas, cuando puedas", "Desde el mínimo mensual. No es obligatorio aportar todos los meses."],
         ["Consigna donde te quede cerca", "Corresponsales bancarios y puntos de pago sirven."],
         ["Revisa tu saldo de vez en cuando", "En el portal puedes ver cuánto llevas y la renta estimada."],
@@ -162,6 +191,26 @@ export const PROGRAMS: Program[] = [
           body: [
             "Entre que te presentas y que recibes, pasan meses. Hay evaluación, hay acompañamiento y hay seguimiento después.",
             "Si necesitas plata esta semana, este no es el camino. Para eso mira el microcrédito. Este es para cuando puedes esperar y quieres montar algo formal.",
+          ],
+        },
+        {
+          title: "¿Sirve para un negocio que ya tengo?",
+          body: [
+            "Depende de la convocatoria. La línea principal es para crear empresa nueva. Algunas convocatorias sí aceptan empresas que ya existen, pero casi siempre piden que estén formalizadas (registradas en la Cámara de Comercio) y con pocos años de creadas.",
+            "Si tienes un taller informal y quieres comprar una máquina, el Fondo Emprender no suele ser el camino. Para eso sirve un microcrédito: es rápido, para montos pequeños y no te pide estar formalizada.",
+          ],
+        },
+        {
+          title: "¿Cuánta plata dan?",
+          body: [
+            "Cambia en cada convocatoria y se mide en salarios mínimos (SMMLV). Por ejemplo, una convocatoria de 2025 daba hasta 42 salarios mínimos si el negocio creaba un empleo formal, y hasta 56 si creaba tres.",
+            "El Fondo pone hasta el 90% del plan. Tú pones el resto. Las cifras vigentes están en los «términos de referencia» de cada convocatoria, en fondoemprender.com.",
+          ],
+        },
+        {
+          title: "¿Y el Sisbén?",
+          body: [
+            "No encontramos un requisito general de Sisbén para el Fondo Emprender. Algunas convocatorias para población vulnerable sí lo piden. Revisa los términos de la convocatoria que te interese.",
           ],
         },
         {

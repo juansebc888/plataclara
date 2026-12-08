@@ -5,6 +5,8 @@ import { NextStep } from "@/components/ui/NextStep";
 import { LazyAhorro } from "@/components/tools/LazyTools";
 import { REFERENCE } from "@/lib/finance";
 import { money } from "@/lib/format";
+import { MoreInfo } from "@/components/ui/MoreInfo";
+import { SECTIONS as AHORRO_EXTRA } from "@/content/extra/ahorro";
 import styles from "../../subpage.module.css";
 
 export const metadata: Metadata = {
@@ -81,6 +83,8 @@ export default function Page() {
           </div>
         </div>
       </section>
+
+      <MoreInfo sections={AHORRO_EXTRA} />
 
       <NextStep
         links={[

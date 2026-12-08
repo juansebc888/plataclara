@@ -27,7 +27,7 @@ const TOOLS = [
   {
     href: "/herramientas/gota-a-gota",
     name: "Cuánto cuesta el gota a gota",
-    desc: "Compara lo que terminas debiendo por el mismo préstamo con un prestamista informal y con crédito formal.",
+    desc: "Compara lo que terminas debiendo por el mismo préstamo con un prestamista informal y con crédito formal (un microcrédito de un banco o cooperativa vigilada por la Superfinanciera, la entidad del Estado que los controla).",
     tone: "red" as const,
   },
   {

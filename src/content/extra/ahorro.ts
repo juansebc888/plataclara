@@ -94,7 +94,7 @@ export const SECTIONS: ExtraSection[] = [
       {
         h: "¿Qué es la retención en la fuente?",
         p: [
-          "Es un pedacito de los intereses que el banco le guarda al Estado como anticipo de impuestos. Por eso te llega un poco menos de lo que dice la tasa.",
+          "Es un pedacito de los intereses que el banco le guarda al Estado como anticipo de impuestos. Por eso te llega un poco menos de lo que dice la tasa. Las cifras de la calculadora ya la descuentan.",
         ],
       },
     ],

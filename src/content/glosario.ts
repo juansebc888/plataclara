@@ -3,6 +3,11 @@
  * ha oído la palabra, y sin usar otra palabra técnica para explicarla.
  */
 
+import { REFERENCE } from "@/lib/finance";
+
+const pct = (x: number) => `${(x * 100).toFixed(1).replace(".", ",")}%`;
+const USURA_MES = Math.pow(1 + REFERENCE.usuraEA, 1 / 12) - 1;
+
 export type Term = {
   term: string;
   short: string;
@@ -74,7 +79,7 @@ export const TERMS: Term[] = [
   {
     term: "Tasa de usura",
     short: "El máximo que alguien puede cobrarte legalmente por prestarte.",
-    long: "La fija la Superintendencia Financiera y cambia cada cierto tiempo. Cobrar por encima de ese tope es un delito, no solo un abuso.",
+    long: `La Superfinanciera la publica cada mes en superfinanciera.gov.co, en el aviso "Superfinanciera certifica el Interés Bancario Corriente". La usura es 1,5 veces esa tasa. Para ${REFERENCE.usuraMes} el tope es ${pct(REFERENCE.usuraEA)} al año, más o menos ${pct(USURA_MES)} al mes. Un gota a gota que cobra 20% al mes te cobra casi 10 veces el tope. Por $100.000 prestados, en un mes el máximo legal de interés son unos $${Math.round(100000 * USURA_MES).toLocaleString("es-CO")}. El gota a gota te cobra $20.000. Cobrar por encima del tope es un delito, no solo un abuso.`,
     group: "deuda",
   },
   {
