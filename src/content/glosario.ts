@@ -124,6 +124,60 @@ export const TERMS: Term[] = [
     long: "Sirve para revisar cobros que no reconoces y como prueba si toca reclamar.",
     group: "cuentas",
   },
+  {
+    term: "Trámite simplificado (depósito de bajo monto)",
+    short: "Una cuenta fácil de abrir: solo te piden la cédula.",
+    long: "No te piden carta laboral ni papeles de ingresos. Nequi, Daviplata y otras billeteras del celular funcionan así. Tiene un tope de cuánta plata puedes mover al mes.",
+    group: "cuentas",
+  },
+  {
+    term: "Refinanciar",
+    short: "Cambiar las condiciones de una deuda para que la cuota te quepa.",
+    long: "Casi siempre te dan más tiempo y la cuota baja. Ojo: si alargas el plazo, puedes pagar más intereses en total. Pregunta siempre cuánto pagas al final.",
+    group: "deuda",
+  },
+  {
+    term: "Gota a gota",
+    short: "Préstamo informal de la calle, con cobro diario e intereses altísimos.",
+    long: "Suelen cobrar 20% al mes o más, muy por encima del tope legal. Si te amenazan, denuncia gratis: Policía 123, GAULA 165 o Fiscalía 122.",
+    group: "deuda",
+  },
+  {
+    term: "Convocatoria",
+    short: "Un llamado abierto para pedir plata o apoyo, con fecha de cierre.",
+    long: "Por ejemplo, el Fondo Emprender del SENA o la alcaldía abren convocatorias de capital semilla para negocios. Hay que inscribirse antes de que cierre.",
+    group: "credito",
+  },
+  {
+    term: "Entidad vigilada",
+    short: "Un banco, billetera o cooperativa que el Estado revisa.",
+    long: "Si es vigilada, tiene reglas que cumplir y puedes quejarte ante quien la vigila. Búscala en superfinanciera.gov.co o en supersolidaria.gov.co.",
+    group: "cuentas",
+  },
+  {
+    term: "Radicado",
+    short: "El número que te dan cuando pones una queja o haces un trámite.",
+    long: "Guárdalo. Con ese número preguntas cómo va tu caso y pruebas que sí reclamaste.",
+    group: "cuentas",
+  },
+  {
+    term: "Retención en la fuente",
+    short: "Un impuesto que te descuentan antes de pagarte.",
+    long: "Por ejemplo, de lo que gana un CDT. No es un cobro extra del banco: es plata que va para la DIAN como adelanto de impuestos.",
+    group: "ahorro",
+  },
+  {
+    term: "Superfinanciera",
+    short: "La entidad del Estado que vigila a bancos, billeteras y aseguradoras.",
+    long: "Se llama Superintendencia Financiera de Colombia. Si el banco y el Defensor del Consumidor Financiero no te resuelven una queja, te puedes quejar allá. También publica la tasa de usura cada mes.",
+    group: "cuentas",
+  },
+  {
+    term: "Supersolidaria",
+    short: "La entidad del Estado que vigila a las cooperativas y fondos de empleados.",
+    long: "Se llama Superintendencia de la Economía Solidaria. Si tienes un problema con una cooperativa, la queja va allá.",
+    group: "cuentas",
+  },
 ];
 
 export const GROUPS: { key: Term["group"]; label: string }[] = [

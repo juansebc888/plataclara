@@ -113,6 +113,32 @@ export default function Page() {
           </div>
 
           <div className="more-details">
+            <h3 className="h3">¿Necesitas plata para una máquina de trabajo?</h3>
+            <div className="more-body">
+              <p>
+                Para comprar una máquina de coser, una nevera o una moto para
+                el negocio, lo más rápido es un microcrédito. Lo dan bancos,
+                cooperativas y ONG microfinancieras. No hace falta que tu
+                negocio esté formalizado.
+              </p>
+              <p>
+                <strong>Un ejemplo:</strong> pides $3.000.000 para una máquina
+                de coser, a 12 meses, con una tasa de 3% mensual. Pagas unos
+                $301.400 al mes. Al final habrás pagado unos $3.616.600: unos
+                $616.600 son intereses.
+              </p>
+              <p>
+                La tasa de 3% es solo un ejemplo. Cada entidad cobra distinto:
+                pide la tasa y el valor total a pagar por escrito, y compara.
+              </p>
+              <p>
+                <Link href="/credito">Mira cómo pedir un crédito sin caer en
+                un gota a gota</Link>
+              </p>
+            </div>
+          </div>
+
+          <div className="more-details">
             <h3 className="h3">¿A dónde voy a pedirlo?</h3>
             <div className="more-body">
               <p>
