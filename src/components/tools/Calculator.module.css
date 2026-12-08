@@ -103,7 +103,7 @@
 
 .peso {
   font-family: var(--font-display), sans-serif;
-  font-weight: 800;
+  font-weight: 700;
   font-size: clamp(26px, 3.2vw, 34px);
   letter-spacing: -0.04em;
   color: var(--ink-2, #4a5562);
@@ -111,7 +111,7 @@
 
 .amountInput {
   font-family: var(--font-display), sans-serif;
-  font-weight: 800;
+  font-weight: 700;
   font-size: clamp(26px, 3.2vw, 34px);
   letter-spacing: -0.04em;
   color: var(--ink);

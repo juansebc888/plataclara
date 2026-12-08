@@ -1,44 +1,46 @@
 .footer {
   background: var(--ink);
-  color: #fff;
-  padding: 32px 0 28px;
+  color: rgba(255, 255, 255, 0.78);
+  padding: 40px 0 32px;
+  font-size: 15px;
 }
 
 .note {
-  font-size: 16px;
-  line-height: 1.55;
+  line-height: 1.6;
+  margin: 0 0 20px;
+  max-width: 60ch;
+}
+.note strong {
   color: #fff;
-  margin: 0 0 12px;
-  max-width: 52ch;
+  font-weight: 600;
 }
 
 .links {
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: 16px 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
   display: flex;
   flex-wrap: wrap;
-  gap: 0 22px;
+  gap: 0 24px;
 }
 
 .link {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: 16px;
   color: #fff;
-  text-decoration-line: underline;
-  text-decoration-color: var(--amber);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
+  font-weight: 500;
+  text-decoration: none;
 }
 .link:hover,
-.link:active {
-  text-decoration-thickness: 4px;
+.link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .base {
-  font-size: 15px;
-  color: rgba(255, 255, 255, 0.82);
-  margin: 12px 0 0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 8px 0 0;
 }
